@@ -40,6 +40,14 @@ export const translations = {
         {
           title: 'Sell-Buy',
           description: 'Smart marketplace that optimizes buying and selling experiences through AI. The system automates description generation and suggests competitive pricing for published products.'
+        },
+        {
+          title: 'PreCare — Preoperative Monitoring',
+          description: 'Phygital preoperative preparation platform designed under TRIZ methodology with two decoupled environments: a Patient Portal featuring an educational hub, staged checklists, and "Sofi" (an Ollama-powered AI voice/chat assistant), plus a real-time Clinical Traffic-Light Risk Dashboard built with Vue 3 and Supabase to prevent avoidable surgery cancellations.'
+        },
+        {
+          title: 'Veterinary Clinic SQL Data Modeling',
+          description: 'Comprehensive relational database design and SQL modeling in Oracle for a veterinary clinic. Structures clinical histories, pets, owners, veterinarians, consultations, surgeries, hospitalizations, daily monitoring, lab exams, billing, and medication inventory with strict referential integrity.'
         }
       ]
     },
@@ -128,6 +136,14 @@ export const translations = {
         {
           title: 'Sell&Buy',
           description: 'Marketplace inteligente que optimiza las experiencias de compra y venta mediante IA. El sistema automatiza la generación de descripciones y sugiere precios competitivos para productos publicados.'
+        },
+        {
+          title: 'PreCare — Monitoreo Preoperatorio',
+          description: 'Plataforma web clínica phygital para la preparación prequirúrgica diseñada bajo metodología TRIZ con dos entornos desacoplados: un Portal del Paciente con centro educativo, cronograma de pautas y la asistente IA por voz y chat "Sofi" (Ollama), y un Tablero Clínico Semáforo de Riesgo en tiempo real con Vue 3 y Supabase para evitar cancelaciones quirúrgicas.'
+        },
+        {
+          title: 'Modelado de Datos SQL — Clínica Veterinaria',
+          description: 'Diseño y modelado relacional completo en Oracle SQL para una clínica veterinaria. Estructura historias clínicas, mascotas, propietarios, veterinarios, consultas, cirugías, hospitalizaciones, monitoreo diario, exámenes de laboratorio, facturación e inventario de medicamentos con estricta integridad referencial.'
         }
       ]
     },

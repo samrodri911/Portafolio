@@ -71,5 +71,19 @@ export const projects = [
     github: 'https://github.com/samrodri911/Sell-Buy',
     live: 'https://sellandbuy-five.vercel.app/',
     image: 'Sell&Buy.png',
+  },
+  {
+    title: 'PreCare — Preoperative Monitoring',
+    description: 'Phygital preoperative preparation platform designed under TRIZ methodology with two decoupled environments: a Patient Portal featuring an educational hub, staged checklists, and "Sofi" (an Ollama-powered AI voice/chat assistant), plus a real-time Clinical Traffic-Light Risk Dashboard built with Vue 3 and Supabase to prevent avoidable surgery cancellations.',
+    tech: ['Vue 3', 'TypeScript', 'Supabase', 'Tailwind CSS', 'Ollama AI', 'FastAPI'],
+    github: 'https://github.com/samrodri911/Monitoreo-Preoperatorio',
+    live: 'https://monitoreo-preoperatorio.vercel.app/login',
+    image: 'PreCare.png',
+  },
+  {
+    title: 'Veterinary Clinic SQL Data Modeling',
+    description: 'Comprehensive relational database design and SQL modeling in Oracle for a veterinary clinic. Structures clinical histories, pets, owners, veterinarians, consultations, surgeries, hospitalizations, daily monitoring, lab exams, billing, and medication inventory with strict referential integrity.',
+    tech: ['Oracle SQL', 'Relational Modeling', 'Database Design'],
+    image: 'Modelado_veterinaria.png',
   }
 ]
